@@ -109,14 +109,16 @@
 <footer class="band"><div class="in"><span>© 2026 SectorRescue</span><a href="LICENSE.txt">Licence</a><a href="THIRD-PARTY.txt">Open-source parts</a><a href="https://github.com/SmartCodingZA/sectorrescue">GitHub</a></div></footer>
 <script>
 // GitHub counts every download of the two files; add them up over all versions.
-fetch("https://api.github.com/repos/SmartCodingZA/sectorrescue/releases?per_page=100").then(r=>r.ok?r.json():Promise.reject()).then(list=>{
-  const n=list.flatMap(r=>r.assets).filter(a=>/^SectorRescue\.(exe|zip)$/.test(a.name)).reduce((s,a)=>s+a.download_count,0);
-  for(const p of document.querySelectorAll(".count")){
-    p.querySelector("b").textContent=n.toLocaleString("en");
-    p.querySelector("span").textContent=n===1?"download so far":"downloads so far";
-    p.hidden=false;
-  }
-}).catch(()=>{});
+// "least" is the number when this page was published, for when GitHub does not answer.
+const least=/*count*/0/*count*/;
+const show=(n,plus)=>document.querySelectorAll(".count").forEach(p=>{
+  p.querySelector("b").textContent=n.toLocaleString("en")+plus;
+  p.querySelector("span").textContent=n===1&&!plus?"download so far":"downloads so far";
+  p.hidden=false;
+});
+fetch("https://api.github.com/repos/SmartCodingZA/sectorrescue/releases?per_page=100").then(r=>r.ok?r.json():Promise.reject()).then(list=>
+  show(list.flatMap(r=>r.assets).filter(a=>/^SectorRescue\.(exe|zip)$/.test(a.name)).reduce((s,a)=>s+a.download_count,0),"")
+).catch(()=>{if(least)show(least,"+")});
 </script>
 </body>
 </html>
