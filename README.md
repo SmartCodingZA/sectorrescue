@@ -1,7 +1,7 @@
 # SectorRescue
 
 Free deleted file recovery for Windows 10 and 11. It reads a drive sector by sector, finds deleted photos,
-documents and videos, and repairs damaged files.
+documents and videos, repairs damaged files, and checks and repairs drives with bad sectors.
 
 **[Download the newest version](../../releases/latest)** or visit [sectorrescue.com](https://sectorrescue.com/).
 
