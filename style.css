@@ -90,4 +90,4 @@ aside h2{font-size:21px;letter-spacing:-.01em}aside ul{padding:0;margin:12px 0 0
 @media(max-width:620px){.toc ul{columns:1}}
 article h2{scroll-margin-top:20px}
 @media(max-width:1020px){nav{column-gap:20px}header nav a[href="#devices"]{display:none}}
-@media(max-width:760px){header nav a:not(.keep){display:none}}
+@media(max-width:760px){header nav>a:not(.keep){display:none}}
