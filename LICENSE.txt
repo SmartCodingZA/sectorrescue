@@ -1,0 +1,18 @@
+SectorRescue
+Copyright (c) 2026 the makers of SectorRescue, sectorrescue.com. All rights reserved.
+
+SectorRescue is free to use, at home and at work.
+
+You may:
+- use it on as many computers as you like
+- pass on the original, unchanged files free of charge
+
+You may not:
+- sell it, or charge for a copy of it
+- change it, or publish it under another name
+- take it apart to copy how it works, except where the law gives you that right
+
+The program comes as it is, without any warranty. No recovery program can promise that a file comes back.
+As far as the law allows, its makers are not liable for lost data or other damage from using it.
+
+The open-source libraries inside SectorRescue keep their own licences. They are listed in THIRD-PARTY.txt.

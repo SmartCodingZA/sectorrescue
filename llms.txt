@@ -1,0 +1,18 @@
+# SectorRescue
+
+> Free deleted file recovery for Windows 10 and 11. It reads a drive sector by sector, finds deleted photos, documents and videos on USB sticks, memory cards, hard disks and SSDs, finds files in the trash of Android phones and in iPhone backups, and repairs damaged files.
+
+- Price: free, at home and at work. Not open source.
+- File systems: NTFS, FAT12, FAT16, FAT32, exFAT
+- Repairs: JPG, PNG, DOCX, XLSX, PPTX, ZIP, PDF, WAV, AVI
+- Limits: SSDs erase deleted files soon after deletion. iPhone storage is encrypted, so only backups can be read. Overwritten files cannot be recovered.
+
+## Guides
+
+- [How to recover deleted files from a USB stick](https://sectorrescue.com/recover-deleted-files-usb-stick/): Files you delete from a USB stick do not go to the Recycle Bin, but their content usually stays on the stick until something new is saved over it. Stop using the stick, scan it with a recovery program, and save what it finds on your PC.
+- [How to recover deleted photos from an SD card](https://sectorrescue.com/recover-deleted-photos-memory-card/): Take the card out of the camera or phone right away and do not take more pictures on it. Put it in a card reader on your PC and scan it. Deleted photos can be recovered until new pictures are saved over them, often also after the camera formatted the card.
+- [How to recover files after formatting a drive](https://sectorrescue.com/recover-files-after-formatting/): After a quick format most files are still on the drive; only the list of their names and places is new. A deep scan finds them by their content. After a full format in Windows, the whole drive is overwritten and nothing can be recovered.
+- [How to recover deleted files in Windows 10 and 11](https://sectorrescue.com/recover-deleted-files-windows/): Look in the Recycle Bin first, then in OneDrive and in File History. If the file is in none of them, scan the drive with a recovery program as soon as you can. On an SSD this only works for a short time, on a hard disk often much longer.
+- [How to recover deleted photos from an Android phone](https://sectorrescue.com/recover-deleted-photos-android/): Look in the trash of your gallery app and of Google Photos first. Deleted photos usually stay there for about 30 days. After that, phones without root give no program access to the deleted data, so only a backup or the memory card can help.
+- [How to recover deleted photos from an iPhone](https://sectorrescue.com/recover-deleted-photos-iphone/): Open the Photos app and look in Recently Deleted, where photos stay for up to 30 days. After that, the only source is a backup or iCloud. No program can read deleted photos from the iPhone itself, because Apple encrypts its storage.
+- [How to repair damaged photos and documents](https://sectorrescue.com/repair-damaged-photos-documents/): First look for another copy: in a backup, an e-mail or on the camera card. If there is none, a repair program can rebuild the broken structure of the file and save what is left. Parts that were overwritten cannot be brought back.
