@@ -1,0 +1,30 @@
+# For Apache. GitHub Pages ignores this file. Each block only works where the server has the module.
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+# One address for search engines: without www.
+RewriteCond %{HTTP_HOST} ^www\.sectorrescue\.com$ [NC]
+RewriteRule ^(.*)$ https://sectorrescue.com/$1 [R=301,L]
+# Nothing of the update machinery is a web page. /.well-known/ stays open for the HTTPS certificate.
+RewriteRule ^\.git - [F,L]
+RewriteRule ^README\.md$ - [F,L]
+</IfModule>
+
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css text/plain application/xml text/xml image/svg+xml
+</IfModule>
+
+<IfModule mod_mime.c>
+AddType image/svg+xml .svg
+AddDefaultCharset utf-8
+</IfModule>
+
+<IfModule mod_headers.c>
+<FilesMatch "\.(png|jpg|ico|svg)$">
+Header set Cache-Control "public, max-age=604800"
+</FilesMatch>
+<FilesMatch "\.(html|css|xml|txt)$">
+Header set Cache-Control "public, max-age=600"
+</FilesMatch>
+</IfModule>
