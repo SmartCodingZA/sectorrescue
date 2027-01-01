@@ -1,11 +1,12 @@
 # SectorRescue
 
-> Free deleted file recovery for Windows 10 and 11. It reads a drive sector by sector, finds deleted photos, documents and videos on USB sticks, memory cards, hard disks and SSDs, finds files in the trash of Android phones and in iPhone backups, repairs damaged files, checks the health of drives, repairs bad sectors and copies failing drives.
+> Free deleted file recovery for Windows 10 and 11. It reads a drive sector by sector, finds deleted photos, documents and videos on USB sticks, memory cards, hard disks and SSDs, finds files in the trash of Android phones and in iPhone backups, finds older versions of files in Windows shadow copies, repairs damaged videos, photos and documents, checks the health of drives, repairs bad sectors and copies failing drives.
 
-- Version: 1.013
+- Version: 1.014
 - Price: free, at home and at work. Not open source.
 - File systems: NTFS, FAT12, FAT16, FAT32, exFAT
-- Repairs: JPG, PNG, DOCX, XLSX, PPTX, ZIP, PDF, WAV, AVI
+- Repairs: MP4, MOV, M4V, M4A, 3GP, JPG, PNG, DOCX, XLSX, PPTX, ZIP, PDF, WAV, AVI
+- Long scans can be saved and continued later
 - Limits: SSDs erase deleted files soon after deletion. iPhone storage is encrypted, so only backups can be read. Overwritten files cannot be recovered. Bad sectors on the drive Windows runs from cannot be repaired from inside Windows.
 
 ## Documentation
@@ -21,6 +22,8 @@
 - [How to recover deleted photos from an Android phone](https://sectorrescue.com/recover-deleted-photos-android/): Look in the trash of your gallery app and of Google Photos first. Deleted photos usually stay there for about 30 days. After that, phones without root give no program access to the deleted data, so only a backup or the memory card can help.
 - [How to recover deleted photos from an iPhone](https://sectorrescue.com/recover-deleted-photos-iphone/): Open the Photos app and look in Recently Deleted, where photos stay for up to 30 days. After that, the only source is a backup or iCloud. No program can read deleted photos from the iPhone itself, because Apple encrypts its storage.
 - [How to repair damaged photos and documents](https://sectorrescue.com/repair-damaged-photos-documents/): First look for another copy: in a backup, an e-mail or on the camera card. If there is none, a repair program can rebuild the broken structure of the file and save what is left. Parts that were overwritten cannot be brought back.
+- [How to repair a damaged MP4 or MOV video](https://sectorrescue.com/repair-damaged-video/): Most videos that will not play still hold their pictures and sound. What is usually missing is the index, which phones and cameras write at the very end of a recording. A repair program can build a new index with the help of a healthy video from the same phone or camera.
+- [How to recover an older version of a file](https://sectorrescue.com/recover-older-version-of-file/): Look in the version history of the program or of OneDrive first, then in Previous Versions in Windows. Windows can also keep earlier states of a whole drive in shadow copies, which come with restore points. SectorRescue looks in them and lists every file that has changed or gone since.
 - [How to find and repair bad sectors](https://sectorrescue.com/repair-bad-sectors/): A bad sector is a small spot on a drive that can no longer be read. Writing to it again makes many of them work: the drive refreshes the spot or puts one of its spare sectors in its place. Spots that stay dead can be marked, so that Windows never saves anything there.
 - [How to check the health of a hard disk or SSD](https://sectorrescue.com/check-hard-drive-health/): Hard disks and SSDs keep a record of their own problems, called SMART. A drive that has replaced sectors, or has sectors waiting for repair, is more likely to fail. SectorRescue shows this record in plain words.
 - [How to copy a failing hard drive](https://sectorrescue.com/copy-failing-hard-drive/): Do not scan or repair a failing drive. Copy it once, the easy parts first and the damaged parts last, and then recover your files from the copy. SectorRescue does this with a rescue copy, and continues where it stopped if the drive drops out.
